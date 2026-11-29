@@ -2,8 +2,7 @@
 
 uv-purifier keeps uv's development workflow on locked,
 Nix-resolved dependencies. Use the normal build and test commands in your
-working tree; building the project itself in the Nix sandbox is an
-optional next step.
+working tree.
 
 uv.lock already pins every dependency of the project with its URL and hash,
 and the Nix library reads it directly. What uv.lock leaves out are the build
